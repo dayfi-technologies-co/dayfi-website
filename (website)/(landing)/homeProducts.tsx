@@ -2,8 +2,6 @@ import Image from "next/image";
 import React from "react";
 import CurrenciesCard from "./currenciesCard";
 import ServiceTypes from "./serviceTypes";
-import JoinUs from "./joinUs";
-import Faq from "./faq";
 
 function HomeProducts() {
   return (

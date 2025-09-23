@@ -3,7 +3,7 @@ import React from "react";
 
 function CurrenciesCard() {
   return (
-    <div className="bg-[url('/assets/svg/linePattern.svg')] bg-[#CAC5FC] pl-[64px] max-md:px-[20px] py-[30px] rounded-[50px] w-full overflow-hidden">
+    <div className="bg-[url('/assets/svg/linePattern.svg')] bg-[#CAC5FC] pl-[64px] max-md:px-[40px] py-[30px] rounded-[50px] w-full overflow-hidden">
       <div className="w-full h-full flex justify-between items-center max-md:flex-col max-md:gap-[20px]">
         <div className="">
           <p className="max-w-[437px] font-secondary  text-left font-[400] text-[32px] leading-[48px] text-[#2A0079]">

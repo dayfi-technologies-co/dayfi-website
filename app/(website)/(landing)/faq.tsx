@@ -49,7 +49,7 @@ function Faq() {
                     key={index}
                     className={` py-[24px] px-[12px] cursor-pointer ${
                       activeIndex === index
-                        ? " border-t-[2px] border-[#BDB6FB] shadow-lg bg-[#FFFFFF] pb-[40px] ease-in duration-500 "
+                        ? " border-t-[2px] border-[#BDB6FB] bg-[#F6F5FE] pb-[40px] ease-in duration-500 "
                         : "border-b-[1px] border-[#BDB6FB] ease-out duration-500"
                     }`}
                   >

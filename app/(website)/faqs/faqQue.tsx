@@ -66,7 +66,7 @@ export default function FaqSection() {
                   key={index}
                   className={`py-4 px-6 border-b border-[#D9D3FF] cursor-pointer transition-all duration-300 ${
                     activeIndex === index
-                      ? "border-t-2 border-[#BDB6FB] shadow-sm bg-white pb-6"
+                      ? "border-t-2 border-[#BDB6FB] pb-6"
                       : ""
                   }`}
                 >

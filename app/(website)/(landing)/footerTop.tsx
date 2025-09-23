@@ -7,7 +7,27 @@ function FooterTop() {
       <div className="container">
         <div className="bg-[url('/assets/svg/footerPattern.svg')] bg-[#040218] px-[64px] max-md:px-[20px] pt-[30px] rounded-[50px] w-full overflow-hidden">
           <div className="w-full h-full flex justify-between items-center max-md:flex-col max-md:gap-[20px]">
-            <div className=""></div>
+            <div className="">
+              {" "}
+              <p className="max-w-[516px] max-xlsm:w-full font-secondary  text-left font-[400] text-[30px] leading-[48px] max-xlsm:text-[20px] max-xlsm:leading-[30px] max-xlsm:text-center text-white">
+                Join the gang. Send money without borders?
+              </p>
+              <div className="max-w-[230px] max-xlsm:w-full flex flex-col items-center mt-[35px]">
+                <Image
+                  src="/assets/svg/comingArrow.svg"
+                  blurDataURL="/assets/svg/comingArrow.svg"
+                  priority
+                  unoptimized={false}
+                  alt="image"
+                  width={17}
+                  height={37}
+                  className="mt-[4px] w-[17px] h-[37px] mb-[36px]"
+                />
+                <button className="btn-primary !py-[10px] !max-sm:px-[5px] flex items-center justify-center gap-[5px]">
+                  Join the waiting list
+                </button>
+              </div>
+            </div>
             <Image
               src="/assets/svg/footerPhone.svg"
               blurDataURL="/assets/svg/footerPhone.svg"
