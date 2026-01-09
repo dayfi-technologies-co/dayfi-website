@@ -66,7 +66,7 @@ function HomeHero() {
                   <span className="gradient-text">Without Borders</span>
                 </p>
                 <p className="mt-[32px] mr-[32px] ml-[32px] font-primary text-center font-[400] text-[16px] leading-[24px] text-[#302D53]">
-                  Seamless international payments for everyone. <br />Send, receive, and manage money across Africa and beyond with Dayfi's secure platform.
+                  Seamless international payments for everyone. <br />Send, receive, and manage money across Africa and beyond with Dayfi&apos;s secure platform.
                 </p>
 
                 {/* Social Proof Indicators */}

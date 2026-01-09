@@ -27,7 +27,7 @@ function Faq() {
 
               <div className="w-[400px] max-xlsm:w-full relative">
                 <p className="font-secondary  text-center font-[400] text-[30px] leading-[48px] text-[#2A0079]">
-                  Questions? We've got answers!{" "}
+                  Questions? We&apos;ve got answers!{" "}
                 </p>
                 <Image
                   src="/assets/svg/productStar.svg"

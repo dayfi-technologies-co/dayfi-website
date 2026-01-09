@@ -19,7 +19,7 @@ function DevelopersHero() {
                             <strong>Developers</strong>
                         </p>
                         <p className="max-w-[620px] text-center max-xlsm:w-full text-[#302D53] font-primary font-[400] text-[16px] leading-[26px] mt-[20px]">
-                            Build with Dayfi's powerful payment infrastructure. Our developer-friendly APIs make cross-border payments simple.
+                            Build with Dayfi&apos;s powerful payment infrastructure. Our developer-friendly APIs make cross-border payments simple.
                         </p>
                     </div>
                 </div>
@@ -42,7 +42,7 @@ function DevelopersHero() {
                     </div>
 
                     <p className="mt-[8px] w-[685px] text-center max-sixm:w-full text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-                        Integrate Africa's most comprehensive payment network into your applications. One API, 20+ countries, instant settlement.
+                        Integrate Africa&apos;s most comprehensive payment network into your applications. One API, 20+ countries, instant settlement.
                     </p>
                 </div>
             </div>

@@ -5,8 +5,6 @@ import HomeProducts from "./homeProducts";
 import JoinUs from "./joinUs";
 import HomePartners from "./homePartners";
 import HomeValueProp from "./homeValueProp";
-import HomeStats from "./homeStats";
-import HomeDevelopers from "./homeDevelopers";
 import HomeSecurity from "./homeSecurity";
 
 export default function Page() {

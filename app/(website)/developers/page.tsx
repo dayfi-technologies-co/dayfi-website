@@ -2,7 +2,6 @@ import React from "react";
 import FooterTop from "../(landing)/footerTop";
 import DevelopersHero from "./developersHero";
 import DevelopersFeatures from "./developersFeatures";
-import HomeDevelopers from "../(landing)/homeDevelopers";
 
 export default function Developers() {
     return (

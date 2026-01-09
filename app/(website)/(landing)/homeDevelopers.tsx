@@ -82,7 +82,7 @@ function HomeDevelopers() {
                             </div>
 
                             <p className="mt-[10px] w-[685px] text-center max-sixm:w-full text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-                                Integrate Dayfi's powerful payment infrastructure into your applications. Our developer-friendly APIs make cross-border payments simple.
+                                Integrate Dayfi&apos;s powerful payment infrastructure into your applications. Our developer-friendly APIs make cross-border payments simple.
                             </p>
 
                             {/* API Preview Card */}
