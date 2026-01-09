@@ -7,13 +7,12 @@ function CurrenciesCard() {
       <div className="w-full h-full flex justify-between items-center max-md:flex-col max-md:gap-[20px]">
         <div className="">
           <p className="max-w-[437px] font-secondary  text-left font-[400] text-[32px] leading-[48px] text-[#2A0079]">
-            Multiple Currencies = Multiple Wallets!
+            One Wallet,<br />One Africa
           </p>
           <p className="mt-[10px] max-w-[657px] text-left max-sixm:w-full text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-            Experience the convenience and flexibility of managing multiple
-            currencies with Dayfi. Our app allows you to hold multiple wallets
-            and easily switch between them, making it easy to transact in
-            various currencies. all.
+            Experience seamless cross-border transactions with a single wallet.
+            Send and receive money across Africa effortlessly, with support for
+            multiple currencies in one unified platform.
           </p>
         </div>
         <Image

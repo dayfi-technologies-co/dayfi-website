@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { FaqQuestionsWithGroup } from "@/db/faqData";
 
 export default function FaqSection() {
@@ -19,7 +20,7 @@ export default function FaqSection() {
       : FaqQuestionsWithGroup.filter((item) => item.group === selectedGroup);
 
   return (
-    <div className="max-content pt-[64px] pb-[450px]">
+    <div className="max-content pt-[64px] pb-[64px]">
       <div className="container">
         <div className="flex justify-center">
           <div className="w-full max-w-6xl flex gap-8 max-mdxl:flex-col">
@@ -107,6 +108,24 @@ export default function FaqSection() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+
+        {/* Still have questions? */}
+        <div className="flex justify-center mt-[64px]">
+          <div className="bg-[#E9E7FE] rounded-[20px] p-[32px] text-center max-w-[500px] w-full">
+            <p className="font-secondary font-[400] text-[24px] leading-[32px] text-[#2A0079]">
+              Still have questions?
+            </p>
+            <p className="mt-[12px] font-primary font-[400] text-[16px] leading-[24px] text-[#302D53]">
+              Our support team is available 24/7 to help you with any questions or concerns.
+            </p>
+            <Link
+              href="/contact-us"
+              className="inline-block mt-[20px] btn-primary"
+            >
+              Contact Support
+            </Link>
           </div>
         </div>
       </div>

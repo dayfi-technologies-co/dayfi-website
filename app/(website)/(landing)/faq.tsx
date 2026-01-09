@@ -1,6 +1,7 @@
 "use client";
 import { FaqQuestions } from "@/db/faqData";
 import Image from "next/image";
+import Link from "next/link";
 import React, { useState } from "react";
 
 function Faq() {
@@ -26,7 +27,7 @@ function Faq() {
 
               <div className="w-[400px] max-xlsm:w-full relative">
                 <p className="font-secondary  text-center font-[400] text-[30px] leading-[48px] text-[#2A0079]">
-                  Questions? We’ve got answers!{" "}
+                  Questions? We've got answers!{" "}
                 </p>
                 <Image
                   src="/assets/svg/productStar.svg"
@@ -47,19 +48,16 @@ function Faq() {
                 {FaqQuestions?.slice(0, 4)?.map((item, index) => (
                   <div
                     key={index}
-                    className={` py-[24px] px-[12px] cursor-pointer ${
-                      activeIndex === index
-                        ? " border-t-[2px] border-[#BDB6FB] bg-[#F6F5FE] pb-[40px] ease-in duration-500 "
-                        : "border-b-[1px] border-[#BDB6FB] ease-out duration-500"
-                    }`}
+                    className={`py-4 px-6 border-b border-[#D9D3FF] cursor-pointer transition-all duration-300 ${activeIndex === index
+                      ? "border-t-2 border-[#BDB6FB] pb-6"
+                      : ""
+                      }`}
                   >
                     <div
                       className="flex items-center justify-between cursor-pointer"
                       onClick={() => toggleAccordion(index)}
                     >
-                      <h3
-                        className={` font-tertiary text-[20px] max-xlsm:text-[16px] max-xlsm:leading-[22px] leading-[28px] text-[#2A0079] font-[700] `}
-                      >
+                      <h3 className="font-tertiary text-[18px] leading-[24px] text-[#2A0079] font-bold">
                         {item.ques}
                       </h3>
                       <div className="transition-transform transform flex-shrink-0">
@@ -71,9 +69,9 @@ function Faq() {
                               priority
                               unoptimized={false}
                               alt="image"
-                              width={32}
-                              height={32}
-                              className=" w-[32px] h-[32px]"
+                              width={20}
+                              height={20}
+                              className=" w-[20px] h-[20px]"
                             />{" "}
                           </div>
                         ) : (
@@ -84,9 +82,9 @@ function Faq() {
                               priority
                               unoptimized={false}
                               alt="image"
-                              width={32}
-                              height={32}
-                              className=" w-[32px] h-[32px]"
+                              width={20}
+                              height={20}
+                              className=" w-[20px] h-[20px]"
                             />{" "}
                           </div>
                         )}
@@ -94,7 +92,7 @@ function Faq() {
                     </div>
                     {activeIndex === index && (
                       <div className=" mt-[20px] ">
-                        <p className="font-[400] font-primary text-[16px] leading-[24px]  text-[#302D53] ease-in-out duration-800">
+                        <p className="font-[400] font-primary text-[14px] leading-[20px]  text-[#302D53] ease-in-out duration-800">
                           {item?.ans}
                         </p>
                       </div>
@@ -107,19 +105,19 @@ function Faq() {
             {/* btn */}
 
             <div className="flex justify-center mt-[24px]">
-              <button className="btn-primary flex justify-center items-center gap-2">
-                Join the waiting list{" "}
-                <Image
+              <Link href="/faqs" className="btn-primary flex justify-center items-center gap-2">
+                See All Questions{" "}
+                {/* <Image
                   src="/assets/svg/nextRoundArrow.svg"
                   blurDataURL="/assets/svg/nextRoundArrow.svg"
                   priority
                   unoptimized={false}
                   alt="image"
-                  width={25}
-                  height={24}
-                  className=" w-[25px] h-[24px]"
-                />{" "}
-              </button>
+                  width={20}
+                  height={18}
+                  className=" w-[20px] h-[18px]"
+                />{" "} */}
+              </Link>
             </div>
           </div>
         </div>

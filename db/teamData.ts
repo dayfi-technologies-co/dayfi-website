@@ -1,7 +1,7 @@
 export const teamData = [
   {
     img: "/assets/svg/paulCleverly.svg",
-    name: "Paul Cleverly",
+    name: "Kolawole Paul",
     position: "Co-founder/CEO",
   },
   {

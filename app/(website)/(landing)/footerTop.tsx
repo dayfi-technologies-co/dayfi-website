@@ -10,7 +10,7 @@ function FooterTop() {
             <div className="">
               {" "}
               <p className="max-w-[516px] max-xlsm:w-full font-secondary  text-left font-[400] text-[30px] leading-[48px] max-xlsm:text-[20px] max-xlsm:leading-[30px] max-xlsm:text-center text-white">
-                Join the gang. Send money without borders?
+                Ready to move money across Africa?
               </p>
               <div className="max-w-[230px] max-xlsm:w-full flex flex-col items-center mt-[35px]">
                 <Image
@@ -23,9 +23,21 @@ function FooterTop() {
                   height={37}
                   className="mt-[4px] w-[17px] h-[37px] mb-[36px]"
                 />
-                <button className="btn-primary !py-[10px] !max-sm:px-[5px] flex items-center justify-center gap-[5px]">
-                  Join the waiting list
-                </button>
+                <div className="flex justify-center mt-[0px]">
+                  <button className="btn-primary flex justify-center items-center gap-2">
+                    Get Started{" "}
+                    <Image
+                      src="/assets/svg/nextRoundArrow.svg"
+                      blurDataURL="/assets/svg/nextRoundArrow.svg"
+                      priority
+                      unoptimized={false}
+                      alt="image"
+                      width={22}
+                      height={20}
+                      className=" w-[22px] h-[20px]"
+                    />{" "}
+                  </button>
+                </div>
               </div>
             </div>
             <Image

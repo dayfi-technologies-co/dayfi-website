@@ -1,107 +1,146 @@
 export const FaqQuestions = [
   {
-    ques: "What are the fees associated with card debit transactions?",
-    ans: 'You can download and install the Dayfi mobile app from your respective app store (e.g., Google Play Store for Android, App Store for iOS). Simply search for "Dayfi" and follow the installation instructions',
+    ques: "What is DayFi?",
+    ans: "DayFi is a fintech platform on a mission to make payments accessible for Africa. We enable fast, secure, and affordable cross-border transfers using stablecoin technology (USDC), making it easier for Africans to send and receive money globally.",
   },
   {
-    ques: "How can I sign up on Dayfi?",
-    ans: "To create an account, open the Dayfi app and select the option to create a new account. Provide the required information, such as your name (First and last name), phone number, preferred 4-digit PIN, business information including business name, type, state, LGA. Agree to the terms and conditions and privacy policy to complete the registration process.",
+    ques: "How do I create a DayFi account?",
+    ans: "Simply download the app, enter your email address, verify it with the OTP sent to your inbox, create a secure password and passcode, then complete your profile with basic information. It takes less than 5 minutes!",
   },
   {
-    ques: "Are virtual USD cards available on Dayfi?",
-    ans: "Certainly! You can add and edit product information on the Product page within the Dayfi application. Navigate to the product page and follow the provided instructions to add or edit product information.",
+    ques: "Is DayFi available in my country?",
+    ans: "DayFi is currently available in Nigeria and expanding across Africa. We're working hard to bring our services to more African countries soon. Stay tuned for updates!",
   },
   {
-    ques: "What should I do if my virtual USD card is declined?",
-    ans: 'Yes, you can add a new customer within the Dayfi app. Select the "Sell" page and follow the instructions to add a new customer.',
+    ques: "What is USDC and why does DayFi use it?",
+    ans: "USDC (USD Coin) is a stablecoin pegged 1:1 to the US Dollar. We use USDC because it enables instant, low-cost transfers without the volatility of traditional cryptocurrencies. Your money maintains its value throughout the transfer process.",
   },
   {
-    ques: "What payment methods are accepted for transactions?",
-    ans: "Dayfi accepts cash and POS terminal for sales. ",
+    ques: "How fast are DayFi transfers?",
+    ans: "Most transfers are completed within minutes! Because we leverage blockchain technology and USDC, we can process transfers much faster than traditional banking systems.",
   },
   {
-    ques: "What actions and capabilities do agents have on the Dayfi app?",
-    ans: "Agents have access to specific capabilities, including point-of-sale (POS) transactions, making sales, withdrawing funds, and transferring money using the POS option.",
+    ques: "How secure is DayFi?",
+    ans: "Security is our top priority. We use bank-grade encryption, secure passcodes, biometric authentication (Face ID/Fingerprint), and partner with Smile ID for identity verification. Your funds and data are always protected.",
   },
   {
-    ques: "Can I view my wallet balance and transaction history?",
-    ans: "Yes, you can view your wallet balance and transaction history in real-time through the Dayfi app. The app provides a detailed overview of past transactions, including date, time, transaction status, and remaining wallet balance.",
+    ques: "What makes DayFi different from other money transfer apps?",
+    ans: "DayFi combines the speed and low cost of blockchain technology with the simplicity of traditional apps. We're built specifically for Africa, understanding local needs, and backed by trusted partners like Yellow Card and Smile ID to deliver a seamless experience.",
   },
   {
-    ques: "Is my business and financial information secure on the Dayfi platform?",
-    ans: "•	Yes, Dayfi takes the security of your business and financial information seriously. The platform implements industry-standard security measures to protect user data and transactions. Your information is encrypted and stored securely, following best practices to ensure privacy and confidentiality.",
+    ques: "How do I contact DayFi support?",
+    ans: "You can reach our support team through the in-app chat, email us at support@dayfi.co, or visit our Help Center. We're here to help 24/7!",
   },
 ];
 
 export const FaqQuestionsWithGroup = [
+  // Getting Started
   {
-    ques: "What are the fees associated with card debit transactions?",
-    ans: "There are no additional fees for card debit transactions on Dayfi. Standard transaction processing fees may apply depending on your bank or payment provider.",
-    group: "General",
+    ques: "What is DayFi?",
+    ans: "DayFi is a fintech platform on a mission to make payments accessible for Africa. We enable fast, secure, and affordable cross-border transfers using stablecoin technology (USDC), making it easier for Africans to send and receive money globally.",
+    group: "Getting Started",
   },
   {
-    ques: "How can I sign up on Dayfi?",
-    ans: "To create an account, open the Dayfi app and select the option to create a new account. Provide the required information, such as your name (First and last name), phone number, preferred 4-digit PIN, business information including business name, type, state, LGA. Agree to the terms and conditions and privacy policy to complete the registration process.",
-    group: "General",
+    ques: "How do I create a DayFi account?",
+    ans: "Simply download the app, enter your email address, verify it with the OTP sent to your inbox, create a secure password and passcode, then complete your profile with basic information. It takes less than 5 minutes!",
+    group: "Getting Started",
   },
   {
-    ques: "Are virtual USD cards available on Dayfi?",
-    ans: "Yes, you can request a virtual USD card directly through the Dayfi app. It’s ideal for online purchases, subscriptions, and international payments.",
-    group: "Virtual Card",
+    ques: "Is DayFi available in my country?",
+    ans: "DayFi is currently available in Nigeria and expanding across Africa. We're working hard to bring our services to more African countries soon. Stay tuned for updates!",
+    group: "Getting Started",
   },
   {
-    ques: "What should I do if my virtual USD card is declined?",
-    ans: "If your virtual USD card is declined, check your available balance, ensure the card isn't blocked, and confirm that the merchant accepts USD cards. You can also contact support via the app for assistance.",
-    group: "Virtual Card",
+    ques: "What documents do I need to verify my account?",
+    ans: "You'll need a valid government-issued ID (National ID, International Passport, or Driver's License). Our identity verification is powered by Smile ID, ensuring your data is secure and the process is seamless.",
+    group: "Getting Started",
   },
   {
-    ques: "How do I manage and track my virtual USD card transactions on different platforms?",
-    ans: "All transactions made with your virtual USD card are logged in real-time within the Dayfi app under the 'Transaction History' section. You can filter by date, amount, or merchant.",
-    group: "Virtual Card",
+    ques: "What makes DayFi different from other money transfer apps?",
+    ans: "DayFi combines the speed and low cost of blockchain technology with the simplicity of traditional apps. We're built specifically for Africa, understanding local needs, and backed by trusted partners like Yellow Card and Smile ID to deliver a seamless experience.",
+    group: "Getting Started",
+  },
+
+  // About USDC & Transfers
+  {
+    ques: "What is USDC and why does DayFi use it?",
+    ans: "USDC (USD Coin) is a stablecoin pegged 1:1 to the US Dollar. We use USDC because it enables instant, low-cost transfers without the volatility of traditional cryptocurrencies. Your money maintains its value throughout the transfer process.",
+    group: "USDC & Transfers",
   },
   {
-    ques: "Can I use my virtual USD card for in-store purchases?",
-    ans: "No, virtual USD cards cannot be used for in-store purchases. They are designed for online and digital transactions only.",
-    group: "Virtual Card",
+    ques: "How fast are DayFi transfers?",
+    ans: "Most transfers are completed within minutes! Because we leverage blockchain technology and USDC, we can process transfers much faster than traditional banking systems.",
+    group: "USDC & Transfers",
   },
   {
-    ques: "Can I use my virtual USD card for recurring payments like subscriptions?",
-    ans: "Yes, your virtual USD card supports recurring payments and subscriptions on platforms like Netflix, Spotify, Amazon, and more.",
-    group: "Virtual Card",
+    ques: "What are the transfer fees?",
+    ans: "DayFi offers competitive rates with transparent pricing. You'll always see the exact fees before confirming any transfer. No hidden charges, ever.",
+    group: "USDC & Transfers",
   },
   {
-    ques: "What platforms can I use my virtual USD card on?",
-    ans: "You can use your virtual USD card on any website or app that accepts Visa/Mastercard or USD-based payments, including online retailers, travel sites, streaming services, and SaaS platforms.",
-    group: "Virtual Card",
+    ques: "What's the minimum and maximum transfer amount?",
+    ans: "Transfer limits depend on your verification level. Basic verified users can send up to a certain limit, while fully verified users enjoy higher limits. Check your profile for your specific limits.",
+    group: "USDC & Transfers",
+  },
+
+  // Security
+  {
+    ques: "How secure is DayFi?",
+    ans: "Security is our top priority. We use bank-grade encryption, secure passcodes, biometric authentication (Face ID/Fingerprint), and partner with Smile ID for identity verification. Your funds and data are always protected.",
+    group: "Security",
   },
   {
-    ques: "Can I use my virtual USD card for international transactions?",
-    ans: "Yes, your virtual USD card supports international transactions in USD and is accepted globally wherever Visa or Mastercard is supported.",
-    group: "Virtual Card",
+    ques: "What is a transaction PIN?",
+    ans: "Your transaction PIN is a 4-digit code required to authorize all wallet transfers. It adds an extra layer of security to ensure only you can move your funds.",
+    group: "Security",
   },
   {
-    ques: "Are there any restrictions on using my virtual USD card on specific platforms?",
-    ans: "Some platforms may restrict usage due to compliance policies or regional limitations. Always verify acceptance before making a purchase.",
-    group: "Virtual Card",
+    ques: "What should I do if I forget my passcode?",
+    ans: "If you forget your passcode, you can reset it by logging out and using the 'Forgot Password' option. You'll verify your identity via email, then create a new passcode.",
+    group: "Security",
   },
   {
-    ques: "What payment methods are accepted for transactions?",
-    ans: "Dayfi accepts cash and POS terminal for sales.",
-    group: "Transactions",
+    ques: "Can I enable biometric login?",
+    ans: "Yes! DayFi supports Face ID and Fingerprint authentication for quick and secure access. You can enable this in your profile settings after setting up your passcode.",
+    group: "Security",
+  },
+
+  // Partners & Technology
+  {
+    ques: "Who is Yellow Card?",
+    ans: "Yellow Card is our trusted partner for crypto-to-fiat conversions. They're Africa's largest cryptocurrency exchange, enabling us to provide seamless cash-out options across multiple African countries.",
+    group: "Partners & Technology",
   },
   {
-    ques: "What actions and capabilities do agents have on the Dayfi app?",
-    ans: "Agents have access to specific capabilities, including point-of-sale (POS) transactions, making sales, withdrawing funds, and transferring money using the POS option.",
-    group: "Account",
+    ques: "Who is Smile ID?",
+    ans: "Smile ID is Africa's leading identity verification provider. They power our KYC (Know Your Customer) process, ensuring secure and reliable identity verification while keeping your personal data safe.",
+    group: "Partners & Technology",
   },
   {
-    ques: "Can I view my wallet balance and transaction history?",
-    ans: "Yes, you can view your wallet balance and transaction history in real-time through the Dayfi app. The app provides a detailed overview of past transactions, including date, time, transaction status, and remaining wallet balance.",
-    group: "Wallet",
+    ques: "Is my personal information safe with DayFi?",
+    ans: "Absolutely. We follow strict data protection protocols and only collect information necessary to provide our services. Your data is encrypted and never shared with unauthorized third parties.",
+    group: "Partners & Technology",
+  },
+
+  // Troubleshooting
+  {
+    ques: "My transfer is taking longer than expected. What should I do?",
+    ans: "While most transfers complete in minutes, occasionally there may be delays due to network congestion or additional verification. If your transfer hasn't completed within 24 hours, please contact our support team.",
+    group: "Troubleshooting",
   },
   {
-    ques: "Is my business and financial information secure on the Dayfi platform?",
-    ans: "Yes, Dayfi takes the security of your business and financial information seriously. The platform implements industry-standard security measures to protect user data and transactions. Your information is encrypted and stored securely, following best practices to ensure privacy and confidentiality.",
-    group: "General",
+    ques: "I sent money to the wrong recipient. Can I reverse it?",
+    ans: "Unfortunately, once a transfer is confirmed, it cannot be reversed due to the nature of blockchain transactions. Always double-check recipient details before confirming. Contact support if you need assistance.",
+    group: "Troubleshooting",
+  },
+  {
+    ques: "Why was my transaction declined?",
+    ans: "Transactions may be declined due to insufficient balance, exceeded limits, or security flags. Check your balance and verification status. If issues persist, contact support for assistance.",
+    group: "Troubleshooting",
+  },
+  {
+    ques: "How do I contact DayFi support?",
+    ans: "You can reach our support team through the in-app chat, email us at support@dayfi.co, or visit our Help Center. We're here to help 24/7!",
+    group: "Troubleshooting",
   },
 ];

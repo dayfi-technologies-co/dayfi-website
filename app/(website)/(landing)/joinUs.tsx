@@ -18,7 +18,7 @@ function JoinUs() {
 
               <div className="w-[400px] max-xlsm:w-full relative">
                 <p className="font-secondary  text-center font-[400] text-[30px] leading-[48px] text-[#2A0079]">
-                  Get started in three easy steps{" "}
+                  Get Started in three easy steps{" "}
                 </p>
                 <Image
                   src="/assets/svg/productStar.svg"
@@ -33,7 +33,7 @@ function JoinUs() {
               </div>
 
               <p className="mt-[8px] w-[685px] text-center max-sixm:w-full text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-                Setting up Dayfi is easy. Follow the steps below to get started.
+                Setting up Dayfi is easy. Follow the steps below to Get Started.
               </p>
             </div>
 
@@ -48,10 +48,9 @@ function JoinUs() {
                   Find the Dayfi app
                 </p>
                 <p className="mt-[16px] text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-                  Find the Dayfi app in the App Store (for Apple devices) or the
-                  Play Store (for Android devices). You can easily search for
-                  the app by typing Dayfi in the search bar to download and
-                  install it
+                  Find the Dayfi app in the App Store (iOS), Play Store (Android),
+                  or visit our website at dayfi.co to use Dayfi on the web.
+                  Search for &quot;Dayfi&quot; to download and install
                 </p>
                 <Image
                   src="/assets/svg/stepArrow.svg"
@@ -70,13 +69,12 @@ function JoinUs() {
                   2
                 </div>
                 <p className="mt-[24px] text-[#2A0079] font-secondary font-[400] text-[20px] leading-[32px]">
-                  Install Dayfi app{" "}
+                  Install or access Dayfi{" "}
                 </p>
                 <p className="mt-[16px] text-[#302D53] font-primary font-[400] text-[16px] leading-[24px]">
-                  Install the app on your device by tapping the Install button
-                  and waiting for the download process to complete. Depending on
-                  your device and internet connection, this may take a few
-                  minutes.
+                  Install the app on your mobile device by tapping Install, or
+                  simply access Dayfi instantly through your web browser—no
+                  download required. Setup takes just a few minutes.
                 </p>
               </div>
 
@@ -109,16 +107,16 @@ function JoinUs() {
 
             <div className="flex justify-center mt-[24px]">
               <button className="btn-primary flex justify-center items-center gap-2">
-                Join the waiting list{" "}
+                Get Started{" "}
                 <Image
                   src="/assets/svg/nextRoundArrow.svg"
                   blurDataURL="/assets/svg/nextRoundArrow.svg"
                   priority
                   unoptimized={false}
                   alt="image"
-                  width={25}
-                  height={24}
-                  className=" w-[25px] h-[24px]"
+                  width={22}
+                  height={20}
+                  className=" w-[22px] h-[20px]"
                 />{" "}
               </button>
             </div>

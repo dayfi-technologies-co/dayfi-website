@@ -1,6 +1,46 @@
 @import url("https://fonts.googleapis.com/css2?family=Boldonse&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+/* Chirp Font Family */
+@font-face {
+  font-family: 'Chirp';
+  src: url('/fonts/chirp/Chirp Regular.woff') format('woff'),
+       url('/fonts/chirp/Chirp Regular.ttf') format('truetype'),
+       url('/fonts/chirp/Chirp Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chirp';
+  src: url('/fonts/chirp/Chirp Medium.woff') format('woff'),
+       url('/fonts/chirp/Chirp Medium.ttf') format('truetype'),
+       url('/fonts/chirp/Chirp Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chirp';
+  src: url('/fonts/chirp/Chirp Bold.woff') format('woff'),
+       url('/fonts/chirp/Chirp Bold.ttf') format('truetype'),
+       url('/fonts/chirp/Chirp Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chirp';
+  src: url('/fonts/chirp/Chirp Heavy.woff') format('woff'),
+       url('/fonts/chirp/Chirp Heavy.ttf') format('truetype'),
+       url('/fonts/chirp/Chirp Heavy.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
 
 @import "tailwindcss";
 :root {
@@ -14,7 +54,7 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono); */
 
-  --font-primary: "Karla", sans-serif;
+  --font-primary: "Chirp", sans-serif;
   --font-tertiary: "Space Grotesk", sans-serif;
   --font-secondary: "Boldonse", sans-serif;
 
@@ -39,16 +79,16 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Karla, Helvetica, sans-serif;
+  font-family: Chirp, Helvetica, sans-serif;
 }
 
 @layer utilities {
   .btn-primary {
-    @apply bg-[#5645F5] duration-[300ms] ease-in-out py-[14px] px-[18px]  text-center cursor-pointer outline-none  text-white text-[14px] font-[500] font-primary leading-[20px] rounded-[4px]  max-sm:w-full;
+    @apply bg-[#5645F5] duration-[300ms] ease-in-out py-[14px] px-[18px]  text-center cursor-pointer outline-none  text-white text-[14px] font-[500] font-primary leading-[20px] rounded-[8px]  max-sm:w-full;
   }
 
   .btn-secondary {
-    @apply bg-[#2A0079] border-[1px] border-[#2A0079] duration-[300ms] ease-in-out py-[14px] px-[18px] text-center  cursor-pointer outline-none font-primary  text-white text-[14px] font-[500] leading-[20px] rounded-[4px]  max-sm:w-full;
+    @apply bg-[#2A0079] border-[1px] border-[#2A0079] duration-[300ms] ease-in-out py-[14px] px-[18px] text-center  cursor-pointer outline-none font-primary  text-white text-[14px] font-[500] leading-[20px] rounded-[8px]  max-sm:w-full;
   }
 
   .container {
