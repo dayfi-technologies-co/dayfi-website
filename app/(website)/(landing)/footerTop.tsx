@@ -24,19 +24,25 @@ function FooterTop() {
                   className="mt-[4px] w-[17px] h-[37px] mb-[36px]"
                 />
                 <div className="flex justify-center mt-[0px]">
-                  <button className="btn-primary flex justify-center items-center gap-2">
-                    Get Started{" "}
-                    <Image
-                      src="/assets/svg/nextRoundArrow.svg"
-                      blurDataURL="/assets/svg/nextRoundArrow.svg"
-                      priority
-                      unoptimized={false}
-                      alt="image"
-                      width={22}
-                      height={20}
-                      className=" w-[22px] h-[20px]"
-                    />{" "}
-                  </button>
+                  <a
+                    href="https://app.dayfi.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <button className="btn-primary flex justify-center items-center gap-2">
+                      Get Started{" "}
+                      <Image
+                        src="/assets/svg/nextRoundArrow.svg"
+                        blurDataURL="/assets/svg/nextRoundArrow.svg"
+                        priority
+                        unoptimized={false}
+                        alt="image"
+                        width={22}
+                        height={20}
+                        className=" w-[22px] h-[20px]"
+                      />{" "}
+                    </button>
+                  </a>
                 </div>
               </div>
             </div>

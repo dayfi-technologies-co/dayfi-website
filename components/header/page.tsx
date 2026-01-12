@@ -225,7 +225,13 @@ export default function Header() {
             </nav>
 
             <div className="max-mdxl:hidden block">
-              <button className="btn-primary">Get Started</button>
+              <a
+                href="https://app.dayfi.co"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <button className="btn-primary">Get Started</button>
+              </a>
             </div>
 
             {/* Mobile Menu Button */}
@@ -374,7 +380,13 @@ export default function Header() {
                 ))}
 
                 <div>
-                  <button className="btn-primary">Get Started</button>
+                  <a
+                    href="https://app.dayfi.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <button className="btn-primary">Get Started</button>
+                  </a>
                 </div>
               </nav>
             </div>

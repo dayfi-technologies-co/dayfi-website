@@ -91,19 +91,25 @@ function HomeHero() {
                 </div>
 
 
-                <button className="mt-[68px] btn-primary !w-auto font-primary group flex items-center justify-center gap-[8px]">
-                  Start Sending Money
-                  <Image
-                    src="/assets/svg/nextRoundArrow.svg"
-                    blurDataURL="/assets/svg/nextRoundArrow.svg"
-                    priority
-                    unoptimized={false}
-                    alt="image"
-                    width={22}
-                    height={20}
-                    className=" w-[22px] h-[20px]"
-                  />{" "}
-                </button>
+                <a
+                  href="https://app.dayfi.co"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <button className="mt-[68px] btn-primary !w-auto font-primary group flex items-center justify-center gap-[8px]">
+                    Start Sending Money
+                    <Image
+                      src="/assets/svg/nextRoundArrow.svg"
+                      blurDataURL="/assets/svg/nextRoundArrow.svg"
+                      priority
+                      unoptimized={false}
+                      alt="image"
+                      width={22}
+                      height={20}
+                      className=" w-[22px] h-[20px]"
+                    />{" "}
+                  </button>
+                </a>
 
                 <p className="mt-[40px] font-primary text-center font-[400] text-[12px] leading-[16px] text-[#5A5775]">
                   Coming to

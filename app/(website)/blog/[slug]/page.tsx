@@ -157,16 +157,22 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               <p className="mt-[12px] font-primary font-[400] text-[16px] leading-[24px] text-[#302D53]">
                 Join thousands of users who are already enjoying fast, secure cross-border transfers with Dayfi.
               </p>
-              <button className="mt-[20px] btn-primary inline-flex items-center gap-2">
-                Get Started
-                <Image
-                  src="/assets/svg/nextRoundArrow.svg"
-                  alt="arrow"
-                  width={22}
-                  height={20}
-                  className="w-[22px] h-[20px]"
-                />
-              </button>
+              <a
+                href="https://app.dayfi.co"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <button className="mt-[20px] btn-primary inline-flex items-center gap-2">
+                  Get Started
+                  <Image
+                    src="/assets/svg/nextRoundArrow.svg"
+                    alt="arrow"
+                    width={22}
+                    height={20}
+                    className="w-[22px] h-[20px]"
+                  />
+                </button>
+              </a>
             </div>
 
             {/* Back to Blog */}

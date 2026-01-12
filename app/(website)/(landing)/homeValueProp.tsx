@@ -223,21 +223,27 @@ function HomeValueProp() {
                             </div>
 
                             {/* CTA */}
-                            <div className="mt-[48px]">
-                                <button className="btn-primary flex items-center gap-[8px]">
-                                    Get Started
-                                    <Image
-                                        src="/assets/svg/nextRoundArrow.svg"
-                                        blurDataURL="/assets/svg/nextRoundArrow.svg"
-                                        priority
-                                        unoptimized={false}
-                                        alt="image"
-                                        width={22}
-                                        height={20}
-                                        className=" w-[22px] h-[20px]"
-                                    />{" "}
-                                </button>
-                            </div>
+                                                        <div className="mt-[48px]">
+                                                                <a
+                                                                    href="https://app.dayfi.co"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                >
+                                                                    <button className="btn-primary flex items-center gap-[8px]">
+                                                                        Get Started
+                                                                        <Image
+                                                                            src="/assets/svg/nextRoundArrow.svg"
+                                                                            blurDataURL="/assets/svg/nextRoundArrow.svg"
+                                                                            priority
+                                                                            unoptimized={false}
+                                                                            alt="image"
+                                                                            width={22}
+                                                                            height={20}
+                                                                            className=" w-[22px] h-[20px]"
+                                                                        />{" "}
+                                                                    </button>
+                                                                </a>
+                                                        </div>
                         </div>
                     </div>
                 </div>
